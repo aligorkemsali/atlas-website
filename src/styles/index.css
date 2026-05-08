@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+  }
+
+  body {
+    @apply bg-atlas-night text-atlas-glow font-sans antialiased;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    @apply bg-atlas-violet/40 text-atlas-star;
+  }
+}
+
+@layer components {
+  /* Custom scrollbar */
+  .atlas-scroll::-webkit-scrollbar {
+    width: 6px;
+  }
+  .atlas-scroll::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .atlas-scroll::-webkit-scrollbar-thumb {
+    @apply bg-atlas-violet/30 rounded-full;
+  }
+  .atlas-scroll::-webkit-scrollbar-thumb:hover {
+    @apply bg-atlas-violet/50;
+  }
+}
